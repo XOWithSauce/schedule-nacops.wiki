@@ -168,10 +168,6 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 	- true: When you deal customers product, based on the customer relationship this might trigger a Buy Bust, spawning a Cop behind you!
 	- false: Disabled
 
-- BuyBusts:
-	- true: When you deal customers product, based on the customer relationship this might trigger a Buy Bust, spawning a Cop behind you!
-	- false: Disabled
-
 - IncludeSpawned:
 	- true: When the mod is running, tries to search for spawned / despawned cops. Only enable this feature if you use mods that spawn or despawn cops at runtime!
 	- false: Default Disabled.
