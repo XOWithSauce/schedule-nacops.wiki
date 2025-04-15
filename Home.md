@@ -3,8 +3,11 @@
 Each event frequency and range has randomization built into it and works as described below.
 
 **Freq** - Frequency in Seconds, The amount of time function has to sleep before it can run again.
+
 **Dist** - Distance in Units, The amount of range object can have to trigger the event.
+
 **Min**  - Minimum value that the property can have in Random Range
+
 **Max**  - Maximum value that the property can have in Random Range
 
 Example: If a player has over 300 000 Total Earnings and 30 days in their save file
