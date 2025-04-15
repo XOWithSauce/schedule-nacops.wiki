@@ -12,7 +12,7 @@ Each event frequency and range has randomization built into it and works as desc
 
 Example: If a player has over 300 000 Total Earnings and 30 days in their save file
 - Lethal Cops will try to run on the nearest officer at a random time between 10 to 30 seconds
-- Lethal cops has 300 000 Total earnings values of 7 and 12 so if player is within a random distance between 7 and 12 units, the lethal cop will try to shoot
+- Lethal cops if player is within a random distance between 7 and 12 units, the lethal cop will try to shoot
 - PI Threshold has the Total Earnings cap of 300 000 money so that means that at a random time between 100 to 200 seconds a Private Investigator will try to be appointed.
 
 
@@ -130,3 +130,70 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 40     | 0.0      | 0.55     |
 
 
+## Events and config
+
+- Override(Parameter):
+	- t﻿rue: Uses the NACops mod settings on the officers and overrides any other mod settings
+	- false: Uses the game default settings on the officers or other mods settings.
+
+- LethalCops:
+	- true: Forces nearby cops to actively target you and lethally hunt you
+	- false: Disabled
+
+- NearbyCrazyCops:
+	- true: Forces nearby cops to actively find you and initiate body search
+	- false: Disabled
+
+- CrazyCops:
+	- true: Forces cops to try and initiate: Vehicle pursuits, Foot pursuits if visible or Initiate Investigations
+	- false: Disabled
+
+- PrivateInvestigator:
+	- true: Forces a nearby cop to transform into a Private Investigator that follows you
+	- false: Disabled
+
+- WeedInvestigator:
+	- true: Forces nearby cops to find you and body search when smoking product nearby
+	- false: Disabled
+
+- CorruptCops:
+	- true: Cops will give you false charges when the events run
+	- false: Disabled
+
+- SnitchingSamples:
+	- true: When you give Potential Customers samples they have a chance to Snitch on you -> Vehicle patrol + Investigation status
+	- false: Disabled
+
+- BuyBusts:
+	- true: When you deal customers product, based on the customer relationship this might trigger a Buy Bust, spawning a Cop behind you!
+	- false: Disabled
+
+- BuyBusts:
+	- true: When you deal customers product, based on the customer relationship this might trigger a Buy Bust, spawning a Cop behind you!
+	- false: Disabled
+
+- IncludeSpawned:
+	- true: When the mod is running, tries to search for spawned / despawned cops. Only enable this feature if you use mods that spawn or despawn cops at runtime!
+	- false: Default Disabled.
+
+
+Default json config:
+
+```
+{
+  "OverrideMovement": true,
+  "OverrideCombatBeh": true,
+  "OverrideBodySearch": true,
+  "OverrideWeapon": true,
+  "OverrideMaxHealth": true,
+  "LethalCops": true,
+  "NearbyCrazyCops": true,
+  "CrazyCops": true,
+  "PrivateInvestigator": true,
+  "WeedInvestigator": true,
+  "CorruptCops": true,
+  "SnitchingSamples": true,
+  "BuyBusts": true,
+  "IncludeSpawned": false
+}
+```
