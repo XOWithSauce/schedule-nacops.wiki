@@ -18,8 +18,8 @@ Docks Raid Event:
 4. Cinematic view of the police arriving will play and the event begins
 5. You will be teleported after the Cinematic event to the Default Spawn point in Warehouse
 
-- During the Event:
-  1. 2 Cops will spawn in the warehouse next to Pots and they will begin destroying them.
-  2. You must kill the cops to stop them from doing this.
-  3. Each Cop can destroy at maximum 6 pots.
-
+During the Event:
+1. 2 Cops will spawn in the warehouse next to Pots and they will begin destroying them.
+2. You must kill the cops to stop them from doing this.
+3. Each Cop can destroy at maximum 6 pots.
+4. Cops will despawn automatically if dead or knocked out or reached maximum pots.
