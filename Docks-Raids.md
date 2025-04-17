@@ -6,8 +6,9 @@ When the Private Investigator is monitoring you actively and you enter the Docks
 
 When the Private Investigator is monitoring you actively and the investigation ends by expire, death, flee, etc. This will decrease Session Heat by 1
 
-
 When the Session Heat is over 20, the player being in the Warehouse and also 30% chance is met a Docks Raid will be started.
+
+The Docks Raid Event must wait for Police Officers to gather at the Police Station before sending the Police Patrol.
 
 ---
 
