@@ -1,4 +1,4 @@
-## v1.7.1
+## v1.7.2
 
 Each event frequency and range has randomization built into it and works as described below.
 
@@ -168,6 +168,10 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 	- true: When you deal customers product, based on the customer relationship this might trigger a Buy Bust, spawning a Cop behind you!
 	- false: Disabled
 
+- DocksRaids:
+	- true: If Private Investigator builds up enough Session Heat, the Police will come to destroy Growing Pots in the Docks Warehouse
+	- false: Disabled
+
 - IncludeSpawned:
 	- true: When the mod is running, tries to search for spawned / despawned cops. Only enable this feature if you use mods that spawn or despawn cops at runtime!
 	- false: Default Disabled.
@@ -190,6 +194,8 @@ Default json config:
   "CorruptCops": true,
   "SnitchingSamples": true,
   "BuyBusts": true,
+  "DocksRaids": true,
   "IncludeSpawned": false
 }
+
 ```
