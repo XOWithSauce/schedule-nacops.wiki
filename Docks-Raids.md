@@ -24,3 +24,12 @@ During the Event:
 2. You must kill the cops to stop them from doing this.
 3. Each Cop can destroy at maximum 6 pots.
 4. Cops will despawn automatically if dead or knocked out or reached maximum pots.
+
+
+
+---
+
+Known Bugs:
+
+If the Police Station tries to spawn a car at the same timeframe as the Police Car is supposed to be dispatched to warehouse, this will prevent the cinematic from running and the function will bug out - preventing the raid police from spawning and cinematic from playing.
+- Fix quit to main menu - load last save of that file... -> Resets also session heat
