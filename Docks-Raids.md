@@ -3,6 +3,7 @@
 ## Navigation
 > [| Home Page |](https://github.com/XOWithSauce/schedule-nacops/wiki) -
 > [| Docks Raids |](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids) -
+> [| Private Investigator |](https://github.com/XOWithSauce/schedule-nacops/wiki/Private-Investigator) -
 
 ---
 
