@@ -1,5 +1,9 @@
 ## v1.7.2
 
+## Events Infos Navigation
+* [Docks Raids](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids)
+
+
 Each event frequency and range has randomization built into it and works as described below.
 
 **Freq** - Frequency in Seconds, The amount of time function has to sleep before it can run again.
