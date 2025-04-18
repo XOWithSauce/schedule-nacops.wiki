@@ -3,6 +3,8 @@
 ## Events Infos Navigation
 * [Docks Raids](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids)
 
+---
+## Randomization and Difficulty
 
 Each event frequency and range has randomization built into it and works as described below.
 
