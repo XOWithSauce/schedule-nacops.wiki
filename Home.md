@@ -1,8 +1,8 @@
 ## v1.7.2
 ---
 ## Navigation
->  [ | Home Page | ](https://github.com/XOWithSauce/schedule-nacops/wiki)
->  [ | Docks Raids | ](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids)
+>  [| Home Page |](https://github.com/XOWithSauce/schedule-nacops/wiki) 
+>  [| Docks Raids |](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids) 
 
 ---
 ## Randomization and Difficulty
