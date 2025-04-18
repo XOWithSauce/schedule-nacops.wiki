@@ -1,7 +1,8 @@
 ## v1.7.2
-
-## Events Infos Navigation
-* [Docks Raids](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids)
+---
+## Navigation
+### * [Home Page](https://github.com/XOWithSauce/schedule-nacops/wiki)
+### * [Docks Raids](https://github.com/XOWithSauce/schedule-nacops/wiki/Docks-Raids)
 
 ---
 ## Randomization and Difficulty
