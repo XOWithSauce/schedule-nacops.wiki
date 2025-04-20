@@ -21,6 +21,6 @@
 - If the player gains any Crime Status, the Private Investigator will conclude the investigation
 
 ## Session Heat Logic
-+6-8 when the Private Investigator concludes an investigation and you are still in Warehouse and you've been seen enough times
-+1-3 when the Private Investigator concludes an investigation and you've been seen frequently and stayed long inside the Warehouse even if you're not currently in the Warehouse.
--1-3 when the investigation ends and none of the above occured
+- **+6-8** when the Private Investigator concludes an investigation and you are still in Warehouse and you've been seen enough times
+- **+1-3** when the Private Investigator concludes an investigation and you've been seen frequently and stayed long inside the Warehouse even if you're not currently in the Warehouse.
+- **-1-3** when the investigation ends and none of the above occured
