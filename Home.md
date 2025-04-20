@@ -100,6 +100,7 @@ Each event frequency and range has randomization built into it and works as desc
 
 ### PI Curfew Attention Probability (by Days Total)  
 > Probability result must be > **0.5** to trigger attention  
+
 | Days | Min Prob | Max Prob |
 |------|----------|----------|
 | 0    | 0.00     | 0.50     |
@@ -116,6 +117,7 @@ Each event frequency and range has randomization built into it and works as desc
 
 ### Snitch Probability (by Days Total)  
 > Probability result must be > **0.8** to snitch  
+
 | Days | Min Prob | Max Prob |
 |------|----------|----------|
 | 0    | 0.00     | 0.80     |
@@ -132,6 +134,7 @@ Each event frequency and range has randomization built into it and works as desc
 
 ### Buy Bust Probability (by Customer Trust Delta * 10)  
 > Probability result must be > **0.5** to trigger bust  
+
 | Trust Delta | Min Prob | Max Prob |
 |-------------|----------|----------|
 | 0           | 0.10     | 1.00     |
