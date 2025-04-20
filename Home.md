@@ -1,4 +1,4 @@
-## v1.7.2
+## v1.7.3
 ---
 ## Navigation
 > [| Home Page |](https://github.com/XOWithSauce/schedule-nacops/wiki) -
@@ -18,13 +18,7 @@ Each event frequency and range has randomization built into it and works as desc
 
 **Max**  - Maximum value that the property can have in Random Range
 
-Example: If a player has over 300 000 Total Earnings and 30 days in their save file
-- Lethal Cops will try to run on the nearest officer at a random time between 10 to 30 seconds
-- Lethal cops if player is within a random distance between 7 and 12 units, the lethal cop will try to shoot
-- PI Threshold has the Total Earnings cap of 300 000 money so that means that at a random time between 100 to 200 seconds a Private Investigator will try to be appointed.
-
-
-### Lethal Cop Frequency (Days Total)
+### Lethal Cop Frequency (by Days Total)
 | Days | Min Freq | Max Freq |
 |------|----------|----------|
 | 0    | 30       | 60       |
@@ -35,7 +29,7 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 40   | 10       | 20       |
 | 50   | 8        | 18       |
 
-### Lethal Cop Range (Total Earnings)
+### Lethal Cop Range (by Total Earnings)
 | Earnings | Min Dist | Max Dist |
 |----------|----------|----------|
 | 0        | 4        | 6        |
@@ -46,7 +40,7 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 600000   | 9        | 14       |
 | 1000000  | 10       | 15       |
 
-### Crazy Cops Frequency (Days Total)
+### Crazy Cops Frequency (by Days Total)
 | Days | Min Freq | Max Freq |
 |------|----------|----------|
 | 0    | 300      | 450      |
@@ -57,7 +51,7 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 40   | 100      | 300      |
 | 50   | 100      | 250      |
 
-### Crazy Cops Range (Total Earnings)
+### Crazy Cops Range (by Total Earnings)
 | Earnings | Min Dist | Max Dist |
 |----------|----------|----------|
 | 0        | 10       | 30       |
@@ -69,7 +63,7 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 1000000  | 30       | 45       |
 | 3000000  | 30       | 50       |
 
-### Nearby Crazy Threshold (Days Total)
+### Nearby Crazy Threshold (by Days Total)
 | Days | Min Freq | Max Freq |
 |------|----------|----------|
 | 0    | 400      | 650      |
@@ -80,7 +74,7 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 40   | 120      | 350      |
 | 50   | 120      | 300      |
 
-### Nearby Crazy Range (Total Earnings)
+### Nearby Crazy Range (by Total Earnings)
 | Earnings | Min Dist | Max Dist |
 |----------|----------|----------|
 | 0        | 10       | 15       |
@@ -90,52 +84,63 @@ Example: If a player has over 300 000 Total Earnings and 30 days in their save f
 | 300000   | 20       | 40       |
 | 500000   | 25       | 40       |
 
-### PI Threshold (Total Earnings)
+### PI Frequency (by Total Earnings)
 | Earnings | Min Freq | Max Freq |
 |----------|----------|----------|
-| 0        | 300      | 400      |
-| 1000     | 200      | 400      |
-| 10000    | 150      | 400      |
-| 30000    | 150      | 300      |
-| 60000    | 100      | 300      |
-| 100000   | 100      | 300      |
-| 300000   | 100      | 200      |
+| 0        | 450      | 800      |
+| 1000     | 380      | 800      |
+| 10000    | 350      | 700      |
+| 30000    | 330      | 690      |
+| 60000    | 330      | 650      |
+| 100000   | 300      | 600      |
+| 300000   | 300      | 570      |
+| 800000   | 300      | 480      |
+| 1500000  | 270      | 400      |
+| 8000000  | 230      | 360      |
 
-### PI Curfew Attention (Days Total)
-**Toggle Attention: `result > 0.5` = true**
+### PI Curfew Attention Probability (by Days Total)  
+> Probability result must be > **0.5** to trigger attention  
 | Days | Min Prob | Max Prob |
 |------|----------|----------|
-| 0    | 0.0      | 0.6      |
-| 5    | 0.0      | 0.7      |
-| 10   | 0.0      | 0.7      |
-| 20   | 0.0      | 0.8      |
-| 30   | 0.0      | 0.8      |
-| 40   | 0.0      | 0.9      |
-| 50   | 0.0      | 1.0      |
+| 0    | 0.00     | 0.50     |
+| 5    | 0.00     | 0.50     |
+| 10   | 0.00     | 0.55     |
+| 20   | 0.00     | 0.55     |
+| 30   | 0.00     | 0.55     |
+| 40   | 0.00     | 0.60     |
+| 50   | 0.00     | 0.62     |
+| 60   | 0.00     | 0.64     |
+| 70   | 0.00     | 0.66     |
+| 80   | 0.00     | 0.68     |
+| 90   | 0.00     | 0.70     |
 
-### Snitch Probability (Days Total)
-**Snitch Sample: `result > 0.8` = true**
+### Snitch Probability (by Days Total)  
+> Probability result must be > **0.8** to snitch  
 | Days | Min Prob | Max Prob |
 |------|----------|----------|
-| 0    | 0.0      | 0.8      |
-| 5    | 0.0      | 0.85     |
-| 10   | 0.0      | 0.9      |
-| 20   | 0.0      | 1.0      |
-| 30   | 0.1      | 1.0      |
-| 40   | 0.2      | 1.0      |
-| 50   | 0.3      | 1.0      |
+| 0    | 0.00     | 0.80     |
+| 5    | 0.00     | 0.85     |
+| 10   | 0.00     | 0.88     |
+| 20   | 0.00     | 0.90     |
+| 30   | 0.00     | 0.93     |
+| 40   | 0.00     | 0.95     |
+| 50   | 0.05     | 1.00     |
+| 60   | 0.10     | 1.00     |
+| 70   | 0.15     | 1.00     |
+| 80   | 0.20     | 1.00     |
+| 90   | 0.25     | 1.00     |
 
-### Buy Bust Probability (Customer Relation * 10)
-**Drug Bust: `result > 0.5` = true**
-| CR x10 | Min Prob | Max Prob |
-|--------|----------|----------|
-| 0      | 0.1      | 1.0      |
-| 5      | 0.05     | 0.9      |
-| 10     | 0.0      | 0.8      |
-| 15     | 0.0      | 0.75     |
-| 20     | 0.0      | 0.65     |
-| 30     | 0.0      | 0.6      |
-| 40     | 0.0      | 0.55     |
+### Buy Bust Probability (by Customer Trust Delta * 10)  
+> Probability result must be > **0.5** to trigger bust  
+| Trust Delta | Min Prob | Max Prob |
+|-------------|----------|----------|
+| 0           | 0.10     | 1.00     |
+| 5           | 0.05     | 0.90     |
+| 10          | 0.00     | 0.80     |
+| 15          | 0.00     | 0.75     |
+| 20          | 0.00     | 0.65     |
+| 30          | 0.00     | 0.60     |
+| 40          | 0.00     | 0.55     |
 
 
 ## Events and config
