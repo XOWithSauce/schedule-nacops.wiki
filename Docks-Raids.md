@@ -6,18 +6,30 @@
 > [| Private Investigator |](https://github.com/XOWithSauce/schedule-nacops/wiki/Private-Investigator) -
 
 ---
+## Session Heat
 
-Session Heat: 
+**Session Heat** is a dynamic value that influences the chance of triggering a Docks Raid. It starts at `0` when a save is loaded and is affected by the Private Investigator's actions.
 
-Value which the Private Investigator increases or decreases. (Starts at 0 when save is loaded)
+### How Session Heat Changes:
 
-When the Private Investigator is monitoring you actively and you enter the Docks Warehouse, this will increase the Session Heat by 8.
+- **+6-8** when the Private Investigator concludes an investigation and you are still in Warehouse and you've been seen enough times
+- **+1-3** (new) when the Private Investigator concludes an investigation and you've been seen frequently and stayed long in proximity or the warehouse — even if you're *not currently in the Warehouse*.
+- **-1-3** when the investigation ends and none of the above occured
 
-When the Private Investigator is monitoring you actively and the investigation ends by expire, death, flee, etc. This will decrease Session Heat by 1
+> Private Investigator uses these metrics to evaluate the Session Heat after investigation concludes
+> - Times seen during the investigation
+> - Time spent near the Investigator
+> - Time spent in the Docks Warehouse
 
-When the Session Heat is over 20, the player being in the Warehouse and also 30% chance is met a Docks Raid will be started.
+### Visual Indicator:
 
-The Docks Raid Event must wait for Police Officers to gather at the Police Station before sending the Police Patrol.
+- Private Investigator’s eyes **glow Yellow** when Session Heat is around halfway to a Docks Raid threshold
+- Eyes **glow Red** when close to the raid threshold
+
+### Trigger Conditions:
+
+- When **Session Heat exceeds 20**, and the player is **in the Docks Warehouse**, this will trigger a **Docks Raid**.
+- When Player tries to exit the Docks Warehouse through the gates, this will immeaditly roll the cinematic and start the event
 
 ---
 
@@ -30,15 +42,9 @@ Docks Raid Event:
 
 During the Event:
 1. 2 Cops will spawn in the warehouse next to Pots and they will begin destroying them.
+2. 4 Armed Cops will spawn in the warehouse and will shoot you if you try to stop them
 2. You must kill the cops to stop them from doing this.
 3. Each Cop can destroy at maximum 6 pots.
-4. Cops will despawn automatically if dead or knocked out or reached maximum pots.
-
-
+4. Cops will despawn automatically if dead, knocked out, reached maximum pots or time out of 40 seconds.
 
 ---
-
-Known Bugs:
-
-If the Police Station tries to spawn a car at the same timeframe as the Police Car is supposed to be dispatched to warehouse, this will prevent the cinematic from running and the function will bug out - preventing the raid police from spawning and cinematic from playing.
-- Fix quit to main menu - load last save of that file... -> Resets also session heat
