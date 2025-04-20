@@ -13,7 +13,7 @@
 ### How Session Heat Changes:
 
 - **+6-8** when the Private Investigator concludes an investigation and you are still in Warehouse and you've been seen enough times
-- **+1-3** (new) when the Private Investigator concludes an investigation and you've been seen frequently and stayed long in proximity or the warehouse — even if you're *not currently in the Warehouse*.
+- **+1-3** when the Private Investigator concludes an investigation and you've been seen frequently and stayed long inside the Warehouse even if you're not currently in the Warehouse.
 - **-1-3** when the investigation ends and none of the above occured
 
 > Private Investigator uses these metrics to evaluate the Session Heat after investigation concludes
