@@ -11,12 +11,16 @@
 ## Base Logic
 
 - The PI will attempt to be appointed based on the game progression. Roughly 3 times a day on average.
-- PI can investigate you for a maximum of 180 seconds
+- PI can investigate you for a maximum of 120 seconds
 - During Saturday and Sunday the Private Investigator can not be appointed
 - Private Investigator gets their own clothing in order to disquise better
 - During Curfew the Private Investigator can't see the player but will based on game progression, toggle their vision and see the player.
-- Private Investigator will try to maintain a 20 units distance from the player during which they monitor and look at the player.
-- If the player is within 100 units distance the PI will start navigating to players nearby position.
-- If the player is in an unreachable location or outside of 100 units distance the Private Investigator will undisquise and resume their previous behaviour
-- When the Private Investigator stops their investigation with player entering the Docks Warehouse, this increases Session Heat by 8.
-- When the Private Investigator stops their investigation with the player running away (outside 100 units) or entering any unreachable location, this decreases the session heat by 1.
+- Private Investigator will try to maintain ~25 units distance from the player during which they monitor and look at the player.
+- If the player is within 90-140 units distance the PI will start warping to nearby player location.
+- If the player is in an unreachable location or outside of 140 units distance the Private Investigator will conclude the investigation
+- If the player gains any Crime Status, the Private Investigator will conclude the investigation
+
+## Session Heat Logic
++6-8 when the Private Investigator concludes an investigation and you are still in Warehouse and you've been seen enough times
++1-3 when the Private Investigator concludes an investigation and you've been seen frequently and stayed long inside the Warehouse even if you're not currently in the Warehouse.
+-1-3 when the investigation ends and none of the above occured
