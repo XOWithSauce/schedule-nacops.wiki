@@ -24,3 +24,6 @@
 - **+6-8** when the Private Investigator concludes an investigation and you are still in Warehouse and you've been seen enough times
 - **+1-3** when the Private Investigator concludes an investigation and you've been seen frequently and stayed long inside the Warehouse even if you're not currently in the Warehouse.
 - **-1-3** when the investigation ends and none of the above occured
+
+
+![Private Investigator Red Eyes](https://imgur.com/a/fME0ga3)
