@@ -26,4 +26,5 @@
 - **-1-3** when the investigation ends and none of the above occured
 
 
-![Private Investigator Red Eyes](https://imgur.com/a/fME0ga3)
+
+<img src="https://imgur.com/a/fME0ga3" alt="Red Eyes Investigator" />
