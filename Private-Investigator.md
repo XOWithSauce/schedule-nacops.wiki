@@ -26,5 +26,5 @@
 - **-1-3** when the investigation ends and none of the above occured
 
 
-
-<img src="https://imgur.com/a/fME0ga3" alt="Red Eyes Investigator" />
+### Example of how Private Investigator eyes start glowing
+[https://imgur.com/a/fME0ga3](https://imgur.com/a/fME0ga3)
