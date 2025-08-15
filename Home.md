@@ -1,4 +1,4 @@
-## v1.7.3
+## v1.8.0
 ---
 ## Navigation
 > [| Home Page |](https://github.com/XOWithSauce/schedule-nacops/wiki) -
@@ -148,6 +148,8 @@ Each event frequency and range has randomization built into it and works as desc
 
 ## Events and config
 
+### Mod Config
+
 - Override(Parameter):
 	- t﻿rue: Uses the NACops mod settings on the officers and overrides any other mod settings
 	- false: Uses the game default settings on the officers or other mods settings.
@@ -214,4 +216,28 @@ Default json config:
   "IncludeSpawned": false
 }
 
+```
+
+### Officers Config
+
+Default json config:
+
+```json
+{
+  "MovementRunSpeed": 9.0,
+  "MovementWalkSpeed": 2.4,
+  "CombatGiveUpRange": 40.0,
+  "CombatGiveUpTime": 60.0,
+  "CombatSearchTime": 60.0,
+  "CombatMoveSpeed": 9.0,
+  "CombatEndAfterHits": 40,
+  "OfficerMaxHealth": 175.0,
+  "WeaponMagSize": 20,
+  "WeaponFireRate": 0.1,
+  "WeaponMaxRange": 20.0,
+  "WeaponReloadTime": 0.5,
+  "WeaponRaiseTime": 0.2,
+  "WeaponHitChanceMax": 0.3,
+  "WeaponHitChanceMin": 0.8
+}
 ```
