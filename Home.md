@@ -197,7 +197,7 @@ Each event frequency and range has randomization built into it and works as desc
 
 Default json config:
 
-```
+```json
 {
   "OverrideMovement": true,
   "OverrideCombatBeh": true,
